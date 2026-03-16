@@ -1,0 +1,6 @@
+torch
+tenseal
+numpy
+matplotlib
+scikit-learn
+pandas
